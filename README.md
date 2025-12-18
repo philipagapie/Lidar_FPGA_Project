@@ -3,7 +3,7 @@
 ## Synopsis
 This project implements a real-time ground segmentation method for LiDAR point clouds, targeted at FPGAs. It uses the Slope Thresholding algorithm to separate obstacles from the ground (drivable surface).
 
-I wrote the hardware description in RustHDL. This is a type-safe language that compiles into Verilog, which helps avoid common logic errors.
+We wrote the hardware description in RustHDL. This is a type-safe language that compiles into Verilog, which helps avoid common logic errors.
 
 ## Project Structure
 * `src/` - Contains the Rust source code (`main.rs`) for the pipeline.
@@ -19,4 +19,5 @@ I wrote the hardware description in RustHDL. This is a type-safe language that c
 ### 1. Create Verilog
 To generate the Verilog code from the Rust files, run:
 ```bash
+
 cargo run
